@@ -1,0 +1,14 @@
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.png
+*.jpg
+*.jpeg
+.git
+.gitignore
+README.md
+.vscode
+.idea
+
